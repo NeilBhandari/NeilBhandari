@@ -1,16 +1,30 @@
-## Hi there 👋
+# Neil Bhandari
 
-<!--
-**NeilBhandari/NeilBhandari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate turned AI builder. Focused on building AI-powered products across computer vision, full-stack applications, and consumer platform analytics.
 
-Here are some ideas to get you started:
+I build practical systems that combine modern AI workflows, clean user interfaces, and real-world use cases across security, health-tech, gaming, fitness, and creator platforms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### Secure Sight
+AI-powered real-time security camera prototype with suspicious behavior detection and Ethereum-based immutable event logging.
+
+### Peer Script
+AI-assisted clinical workflow tool with MongoDB integration for patient records and prescription support.
+
+### Sunshine View
+AI-powered weather intelligence app that turns forecast data into actionable daily recommendations.
+
+### Scholar Sync
+Campus resource discovery platform using AI-assisted recommendations for students.
+
+### Dare Mighty Things - PMS
+Hackathon-winning project built under time constraints, demonstrating rapid product development and execution.
+
+## Current Focus
+
+- Applied AI products
+- Computer vision
+- Full-stack development
+- AI-assisted analytics
+- Gaming and creator economy tools
