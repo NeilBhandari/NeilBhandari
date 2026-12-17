@@ -1,30 +1,31 @@
 # Neil Bhandari
 
-Computer Science graduate turned AI builder. Focused on building AI-powered products across computer vision, full-stack applications, and consumer platform analytics.
+[**neilbhandari.net**](https://neilbhandari.net/) · [LinkedIn](https://www.linkedin.com/in/neil-bhandari/)
 
-I build practical systems that combine modern AI workflows, clean user interfaces, and real-world use cases across security, health-tech, gaming, fitness, and creator platforms.
+I’m a full-stack engineer with a background in early-stage venture capital and a B.S. in Computer Science from Florida International University. I build AI tools that let people inspect a suggestion before acting on it.
 
-## Featured Projects
+## Featured projects
 
-### Secure Sight
-AI-powered real-time security camera prototype with suspicious behavior detection and Ethereum-based immutable event logging.
+### RiverGlass · [Live demo](https://neilbhandari.net/riverglass) · [Source](https://github.com/NeilBhandari/riverglass)
 
-### Peer Script
-AI-assisted clinical workflow tool with MongoDB integration for patient records and prescription support.
+RiverGlass is a conversational trip planner for Chicago. I used Three.js and OpenStreetMap data to render all 77 community areas in 3D.
 
-### Sunshine View
-AI-powered weather intelligence app that turns forecast data into actionable daily recommendations.
+Try *“We’re 30 minutes late. Avoid the Blue Line and keep our last stop.”* You can compare routes on the map and see which stops still fit before you change your itinerary.
 
-### Scholar Sync
-Campus resource discovery platform using AI-assisted recommendations for students.
+### CyberShell · [Source](https://github.com/NeilBhandari/CyberShell) · [Releases](https://github.com/NeilBhandari/CyberShell/releases)
 
-### Dare Mighty Things - PMS
-Hackathon-winning project built under time constraints, demonstrating rapid product development and execution.
+I built CyberShell to catch bugs before I push. A Python scheduler coordinates AI agents that review local code or a GitHub repository. The React dashboard lets you trace a finding to the exact lines of code, replay the review, and test a proposed fix in isolation.
 
-## Current Focus
+## Venture capital at Plug and Play
 
-- Applied AI products
-- Computer vision
-- Full-stack development
-- AI-assisted analytics
-- Gaming and creator economy tools
+In 2025, I evaluated more than 100 early-stage startups across AI, travel, and mobility at Plug and Play Tech Center in Sunnyvale. I also co-wrote a report on how airlines and hotels use generative AI and presented our findings at the Winter Summit.
+
+I’m especially interested in how founders turn a working prototype into a product people rely on. My technical interests include AI agents, computer vision, cybersecurity, game development, and tools for creators.
+
+## More projects
+
+- [Secure Sight](https://github.com/NeilBhandari/SecureSight) uses real-time computer vision to detect events in video and records them on Ethereum.
+- [PeerScript](https://github.com/NeilBhandari/PeerScript) brings patient records and AI-assisted prescription support into one clinical workflow.
+- [Sunshine View](https://github.com/NeilBhandari/SunshineView) turns weather forecasts into personalized daily recommendations.
+- [ScholarSync](https://github.com/NeilBhandari/ScholarSync) helps students find scholarships, campus events, and academic opportunities.
+- At [Dare Mighty Things 2019](https://github.com/NeilBhandari/DareMightyThings2019), I led development of a tool that turned location data into commercial property descriptions for JLL. Our team won the grand prize.
