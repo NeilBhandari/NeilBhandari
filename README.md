@@ -2,11 +2,11 @@
 
 [**neilbhandari.net**](https://neilbhandari.net/) · [LinkedIn](https://www.linkedin.com/in/neil-bhandari/)
 
-I’m a **Product Engineer at Vara5**, building an AI-powered luxury travel platform with the founding team. I have a B.S. in Computer Science from Florida International University and a background in early-stage venture capital.
+I’m a **Product Engineer at Vara5**, where I build booking and recommendation features for an AI-powered luxury travel platform. I have a B.S. in Computer Science from Florida International University and a background in early-stage venture capital.
 
 ## Vara5 · March 2026 – Present
 
-I compared luxury travel platforms and AI trip planners to help choose our first features. I now work directly with the founders to design, build, test, and release those features in private alpha.
+I benchmarked travel apps and AI trip planners to help define the platform’s first features. I now build, test, and release full-stack features in private alpha.
 
 - **Hotel booking** - I integrate global distribution systems and hotel supplier APIs so travelers can check live rates, see which rooms are available, and book a stay.
 - **Personalization** - I integrate language models, refine prompts, and evaluate how closely the recommendations match each traveler’s preferences.
