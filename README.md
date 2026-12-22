@@ -8,8 +8,8 @@ I’m a **Product Engineer at Vara5**, building an AI-powered luxury travel plat
 
 I compared luxury travel platforms and AI trip planners to help choose our first features. I now work directly with the founders to design, build, test, and release those features in private alpha.
 
-- **Hotel booking** — I integrate global distribution systems and hotel supplier APIs so travelers can check live rates, see which rooms are available, and book a stay.
-- **Personalization** — I integrate language models, refine prompts, and evaluate how closely the recommendations match each traveler’s preferences.
+- **Hotel booking** - I integrate global distribution systems and hotel supplier APIs so travelers can check live rates, see which rooms are available, and book a stay.
+- **Personalization** - I integrate language models, refine prompts, and evaluate how closely the recommendations match each traveler’s preferences.
 
 ## Featured projects
 
